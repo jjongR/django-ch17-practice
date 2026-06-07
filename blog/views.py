@@ -3,7 +3,6 @@ from django.utils import timezone
 from .models import Post
 from .forms import PostForm
 
-
 def post_list(request):
     posts = Post.objects.filter(
         published_date__lte=timezone.now()
@@ -45,3 +44,6 @@ def post_edit(request, pk):
         form = PostForm(instance=post)
 
     return render(request, 'blog/post_edit.html', {'form': form})
+
+def js_test(request):
+    return render(request, 'blog/js_test.html', {})

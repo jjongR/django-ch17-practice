@@ -52,3 +52,12 @@ h1, h2, h3, h4 {
     margin-top: 20px;
     text-decoration: none;
 }
+
+.intruder-image-list {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin-top: 10px;
+}
